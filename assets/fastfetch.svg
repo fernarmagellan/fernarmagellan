@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="208" viewBox="0 0 760 208" role="img" aria-labelledby="title description">
+  <title id="title">fernarmagellan — Fastfetch</title>
+  <desc id="description">Arch Linux ASCII logo. OS: Arch Linux. Languages: Rust, C++, C#. Terminal: kitty. Editor: Neovim. VCS: Git. AI: ChatGPT, Gemini.</desc>
+  <rect x=".5" y=".5" width="759" height="207" rx="8" fill="#10151c" stroke="#30363d"/>
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace">
+    <text x="20" y="23" font-size="12" fill="#8b949e">$ fastfetch</text>
+    <g xml:space="preserve" fill="#1793d1" font-size="16" font-weight="600">
+      <text x="40" y="43">            /\</text>
+      <text x="40" y="59">           /  \</text>
+      <text x="40" y="75">          /\   \</text>
+      <text x="40" y="91">         /      \</text>
+      <text x="40" y="107">        /        \</text>
+      <text x="40" y="123">       /    ,,    \</text>
+      <text x="40" y="139">      /    |  |    \</text>
+      <text x="40" y="155">     /     |  |     \</text>
+      <text x="40" y="171">    /   _-'    '-_   \</text>
+      <text x="40" y="187">   /_--'          '--_\</text>
+    </g>
+    <text x="300" y="31" font-size="16" font-weight="600" fill="#58a6ff">fernarmagellan<tspan fill="#c9d1d9">@</tspan>arch</text>
+    <path d="M300 41h218" stroke="#30363d"/>
+    <g font-size="14">
+      <text x="300" y="63" fill="#58a6ff" font-weight="600">OS:</text><text x="419" y="63" fill="#c9d1d9">Arch Linux</text>
+      <text x="300" y="82" fill="#58a6ff" font-weight="600">Languages:</text><text x="419" y="82" fill="#c9d1d9">Rust, C++, C#</text>
+      <text x="300" y="101" fill="#58a6ff" font-weight="600">Terminal:</text><text x="419" y="101" fill="#c9d1d9">kitty</text>
+      <text x="300" y="120" fill="#58a6ff" font-weight="600">Editor:</text><text x="419" y="120" fill="#c9d1d9">Neovim</text>
+      <text x="300" y="139" fill="#58a6ff" font-weight="600">VCS:</text><text x="419" y="139" fill="#c9d1d9">Git</text>
+      <text x="300" y="158" fill="#58a6ff" font-weight="600">AI:</text><text x="419" y="158" fill="#c9d1d9">ChatGPT, Gemini</text>
+    </g>
+    <g>
+      <rect x="300" y="178" width="19" height="12" rx="1" fill="#30363d"/>
+      <rect x="322" y="178" width="19" height="12" rx="1" fill="#f85149"/>
+      <rect x="344" y="178" width="19" height="12" rx="1" fill="#56d364"/>
+      <rect x="366" y="178" width="19" height="12" rx="1" fill="#e3b341"/>
+      <rect x="388" y="178" width="19" height="12" rx="1" fill="#1793d1"/>
+      <rect x="410" y="178" width="19" height="12" rx="1" fill="#bc8cff"/>
+      <rect x="432" y="178" width="19" height="12" rx="1" fill="#39c5cf"/>
+      <rect x="454" y="178" width="19" height="12" rx="1" fill="#e6edf3"/>
+    </g>
+  </g>
+</svg>
