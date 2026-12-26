@@ -34,7 +34,7 @@ const render = function(snapshot) {
   for(const d of days){
     const n=index(d.date), c=Math.floor(n/7), r=n%7, px=x0+c*step, py=y0+r*step;
     const date=new Date(d.date+"T00:00:00Z");
-    if(date.getUTCDate()===1||!months.size)months.set(c,monthNames[date.getUTCMonth()]);
+    if(date.getUTCDate()===1)months.set(c,monthNames[date.getUTCMonth()]);
     cells+=`<rect x="${px}" y="${py}" width="10" height="10" rx="2" fill="${green[0]}"/>`;
     if(d.count>0||d.level>0){
       const lvl=d.level??Math.min(4,Math.ceil(d.count/2));
@@ -46,7 +46,7 @@ const render = function(snapshot) {
     }
   }
   let last=-10;for(const [c,m] of months){if(c-last>=3&&x0+c*step+26<760){labels+=text(x0+c*step,39,m,10,"#8b949e");last=c;}}
-  const activity=`${base} height="151" viewBox="0 0 760 151" role="img" aria-label="${fmt(total)} contributions in the last year"><title>${fmt(total)} contributions in the last year</title><style>${css.join("\n")}</style><g ${font}>${badge(0,0,760,151)}${text(19,23,"Contribution activity",13,"#e6edf3","600")}${text(741,23,`${fmt(total)} contributions · last year`,11,"#8b949e","400","end")}${labels}${cells}<path class="snake" d="${path.join(" ")}" stroke="#a78bfa" stroke-width="8"/><path class="snake head" d="${path.join(" ")}" stroke="#e0d7ff" stroke-width="8"/>${text(19,139,"Less",9,"#8b949e")}${green.map((g,i)=>`<rect x="${51+i*13}" y="130" width="10" height="10" rx="2" fill="${g}"/>`).join("")}${text(121,139,"More",9,"#8b949e")}</g></svg>`;
+  const activity=`${base} height="162" viewBox="0 0 760 162" role="img" aria-label="${fmt(total)} contributions in the last year"><title>${fmt(total)} contributions in the last year</title><style>${css.join("\n")}</style><g ${font}>${badge(0,0,760,162)}${text(19,23,"Contribution activity",13,"#e6edf3","600")}${text(741,23,`${fmt(total)} contributions · last year`,11,"#8b949e","400","end")}${labels}${cells}<path class="snake" d="${path.join(" ")}" stroke="#a78bfa" stroke-width="8"/><path class="snake head" d="${path.join(" ")}" stroke="#e0d7ff" stroke-width="8"/>${text(19,151,"Less",9,"#8b949e")}${green.map((g,i)=>`<rect x="${51+i*13}" y="142" width="10" height="10" rx="2" fill="${g}"/>`).join("")}${text(121,151,"More",9,"#8b949e")}</g></svg>`;
   const active=days.filter(d=>d.count>0||d.level>0).length;
   const entries=Object.entries(languages).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0]));
   const top=entries.slice(0,5);if(entries.length>5)top.push(["Other",entries.slice(5).reduce((a,b)=>a+b[1],0)]);
