@@ -1,6 +1,6 @@
 # Fernarmagellan
 
-<img src="./assets/fastfetch.svg" alt="Fastfetch: Arch Linux, Rust, C++, C#, kitty, Neovim, Git, ChatGPT and Gemini" width="100%" />
+<img src="./assets/fastfetch-responsive.svg" alt="Fastfetch: Arch Linux, Rust, C++, C#, kitty, Neovim, Git, ChatGPT and Gemini" width="100%" />
 
 <img src="./assets/activity.svg" alt="Animated GitHub contribution calendar" width="100%" />
 
